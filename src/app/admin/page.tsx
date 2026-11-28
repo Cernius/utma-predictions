@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AdminPanel } from "@/components/AdminPanel";
 
 export const metadata: Metadata = {
-  title: "UTMA #20 · Admin",
+  title: "UTMA #21 · Admin",
   // Unlinked from the site, and kept out of search results.
   robots: { index: false, follow: false },
 };

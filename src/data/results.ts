@@ -15,10 +15,10 @@ export type FightResult = {
 
 /**
  * Official outcomes for the live event, transcribed from the UTMA stats fight cards:
- * https://stats.uniquetma.com/fightcard/21/main-card and /prelims.
+ * https://stats.uniquetma.com/fightcard/22/main-card and /prelims.
  * Keyed by the fight ids in event.ts — a missing entry means "not fought yet", so
  * /rezultatai fills in through the night as results are added here.
  *
- * Past events keep their own copy, e.g. src/data/archive/utma-19.ts.
+ * Past events keep their own copy, e.g. src/data/archive/utma-20.ts.
  */
 export const results: Record<string, FightResult> = {};

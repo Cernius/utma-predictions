@@ -1,9 +1,9 @@
-# UTMA #20 — spėjimų žaidimas
+# UTMA #21 — spėjimų žaidimas
 
 **Live: https://cernius.github.io/utma-predictions/**
 
-Unofficial fan prediction game for the [UTMA #20](https://stats.uniquetma.com/fightcard/21/main-card)
-main card and [prelims](https://stats.uniquetma.com/fightcard/21/prelims). Visitors enter a name, then for every fight pick the winner, the victory type
+Unofficial fan prediction game for the [UTMA #21](https://stats.uniquetma.com/fightcard/22/main-card)
+main card and [prelims](https://stats.uniquetma.com/fightcard/22/prelims). Visitors enter a name, then for every fight pick the winner, the victory type
 (knockout or points) and — for a knockout — the round. Everyone's picks stream in live and the
 crowd split is revealed per fight once your own prediction is complete.
 
@@ -43,7 +43,7 @@ enable Anonymous Authentication and tighten the write rule to `auth.uid === $vot
 Stored shape:
 
 ```
-predictions/utma-20/<voterId>
+predictions/utma-21/<voterId>
   name: "TITAS"
   updatedAt: 1758520000000
   picks/<fightId>
@@ -107,8 +107,10 @@ Past events keep their own copy of the card and the outcomes under `src/data/arc
 read-only page at `/archyvas/<eventId>` — the same standings board, with no name gate, scoring the
 ballots still sitting under `predictions/<eventId>`. UTMA #19 is at
 [`/archyvas/utma-19`](https://cernius.github.io/utma-predictions/archyvas/utma-19/) (nine
-stoppages and three decisions, so a perfect card was worth **33**), linked from the front page and
-from `/rezultatai`.
+stoppages and three decisions, so a perfect card was worth **33**). UTMA #20 is at
+[`/archyvas/utma-20`](https://cernius.github.io/utma-predictions/archyvas/utma-20/) (three
+stoppages and seven decisions, so **23**), linked from the front page and from `/rezultatai`. Its
+no contest and its draw have no winner, so they have no entry in the outcomes and score nothing.
 
 To archive the event that just finished, before swapping in the next card:
 
@@ -164,4 +166,4 @@ fixing the expected fight ids in `src/lib/guesses.test.ts`. Changing `event.id` 
 and the saved names fresh: players enter their name again, and the previous event's data stays
 untouched under its own key, which is what the archive reads.
 
-Note that UTMA's own fight card URLs are offset by one — `/fightcard/21/` is UTMA #20.
+Note that UTMA's own fight card URLs are offset by one — `/fightcard/22/` is UTMA #21.

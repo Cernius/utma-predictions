@@ -151,10 +151,10 @@ export function ResultsBoard({
                 Visi spėjimai →
               </Link>
               <Link
-                href="/archyvas/utma-19"
+                href="/archyvas/utma-20"
                 className="label text-[9px] text-muted transition hover:text-acid"
               >
-                UTMA #19 →
+                UTMA #20 →
               </Link>
             </>
           )}
